@@ -26,10 +26,15 @@ The dataset contains retail transaction information, including order details, cu
 
 ## Key Performance Indicators (KPIs)
 
+## Key Performance Indicators (KPIs)
+
 | KPI | Result |
 |---|---:|
 | Total Sales | $14,956,982 |
 | Total Profit | $3,747,121.20 |
+| Profit Margin | 25.05% |
+| Unique Orders | 9,994 |
+| Highest Monthly Sales | $1,794,831 |
 
 ## Business Questions
 This dashboard focuses on the following questions:
